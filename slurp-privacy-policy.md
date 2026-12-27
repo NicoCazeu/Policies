@@ -5,19 +5,35 @@ Last updated: December 27, 2026. [Version française ci-dessous](#slurp--politiq
 Slurp! ("the game", package com.softcaze.slurp) is published by Softcaze ("we").
 
 ## Information we collect
-None. The game has no account, contains no advertising or analytics SDK, and sends no data to us or to third parties. Your progress and settings are stored only on your device.
+We do not ask for your name, e-mail address or contacts, and the game has no account. Your progress and settings are stored on your device.
+
+The game includes analytics and attribution tools that automatically collect, from the first launch:
+- the **advertising ID**, app set ID and random installation identifiers;
+- device information (model, Android version, language, memory, battery), app version and performance measurements;
+- IP address, from which an approximate location (country/region) can be derived;
+- how you play: sessions, levels started and finished, durations, hints used;
+- crash and error reports, and the install source.
+
+## Third parties
+These data are sent to, and processed by:
+- **Voodoo** (game publishing analytics), https://www.voodoo.io/privacy
+- **Adjust** (install attribution), https://www.adjust.com/terms/privacy-policy/
+- **GameAnalytics** (game analytics), https://gameanalytics.com/privacy/
+- **Meta / Facebook SDK** (campaign attribution), https://www.facebook.com/privacy/policy/
+
+They are used to run and improve the game, measure performance, prevent fraud and measure advertising campaigns.
 
 ## Advertising
-The only advertisements in this version are simulated: a placeholder screen that you choose to open to get extra hints. No real advertisement is requested or shown. If real advertising or analytics are added in a future version, this policy will be updated before release.
+No real advertisement is shown in this version. The "ad" offering extra hints is a simulated placeholder screen.
 
 ## Notifications
 The game may ask to send reminder notifications. They are scheduled on your device and can be turned off in the game settings or in Android settings.
 
 ## Your choices
-You can erase all data from the game settings ("Erase my data") or by uninstalling the game.
+You can reset or delete your advertising ID in Android settings (Settings > Privacy > Ads). "Erase my data" in the game, or uninstalling it, removes the data stored on your device. To ask for access to or deletion of data already sent, write to us.
 
 ## Children
-We do not collect information from anyone, including children.
+The game is not directed at children under 13.
 
 ## Contact
 softcaze.apps@gmail.com
@@ -31,19 +47,35 @@ Dernière mise à jour : 27 décembre 2026.
 Slurp! (« le jeu », package com.softcaze.slurp) est édité par Softcaze (« nous »).
 
 ## Informations collectées
-Aucune. Le jeu n'a pas de compte, ne contient aucun SDK publicitaire ni d'analytique, et n'envoie aucune donnée à nous ni à des tiers. Votre progression et vos réglages sont enregistrés uniquement sur votre appareil.
+Nous ne demandons ni votre nom, ni votre e-mail, ni vos contacts, et le jeu n'a pas de compte. Votre progression et vos réglages sont enregistrés sur votre appareil.
+
+Le jeu contient des outils d'analyse et d'attribution qui collectent automatiquement, dès le premier lancement :
+- l'**identifiant publicitaire**, l'identifiant de groupe d'applications et des identifiants d'installation aléatoires ;
+- des informations sur l'appareil (modèle, version d'Android, langue, mémoire, batterie), la version du jeu et des mesures de performance ;
+- l'adresse IP, dont on peut déduire une localisation approximative (pays, région) ;
+- votre façon de jouer : sessions, niveaux commencés et terminés, durées, indices utilisés ;
+- les rapports de plantage et d'erreur, et la source de l'installation.
+
+## Tiers
+Ces données sont envoyées à, et traitées par :
+- **Voodoo** (analyse pour l'édition de jeux), https://www.voodoo.io/privacy
+- **Adjust** (attribution des installations), https://www.adjust.com/terms/privacy-policy/
+- **GameAnalytics** (analyse de jeu), https://gameanalytics.com/privacy/
+- **Meta / SDK Facebook** (attribution des campagnes), https://www.facebook.com/privacy/policy/
+
+Elles servent à faire fonctionner et améliorer le jeu, mesurer les performances, prévenir la fraude et mesurer les campagnes publicitaires.
 
 ## Publicité
-Les seules publicités de cette version sont simulées : un écran factice que vous choisissez d'ouvrir pour obtenir des indices. Aucune publicité réelle n'est demandée ni affichée. Si de vraies publicités ou de l'analytique sont ajoutées, cette politique sera mise à jour avant la sortie.
+Aucune publicité réelle n'est affichée dans cette version. La « publicité » qui donne des indices est un écran factice simulé.
 
 ## Notifications
 Le jeu peut demander à envoyer des notifications de rappel. Elles sont programmées sur votre appareil et peuvent être désactivées dans les paramètres du jeu ou d'Android.
 
 ## Vos choix
-Vous pouvez tout effacer depuis les paramètres du jeu (« Effacer mes données ») ou en désinstallant le jeu.
+Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Android (Paramètres > Confidentialité > Annonces). « Effacer mes données » dans le jeu, ou sa désinstallation, supprime les données enregistrées sur l'appareil. Pour consulter ou faire supprimer les données déjà envoyées, écrivez-nous.
 
 ## Enfants
-Nous ne collectons d'information sur personne, enfants compris.
+Le jeu ne s'adresse pas aux enfants de moins de 13 ans.
 
 ## Contact
 softcaze.apps@gmail.com
