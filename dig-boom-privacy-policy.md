@@ -1,6 +1,6 @@
 # Dig & Boom – Privacy Policy
 
-Last updated: December 23, 2026. [Version française ci-dessous](#dig--boom--politique-de-confidentialité).
+Last updated: December 30, 2026. [Version française ci-dessous](#dig--boom--politique-de-confidentialité).
 
 Dig & Boom ("the game") is published by Softcaze ("we"). This policy explains how the game handles information.
 
@@ -10,7 +10,7 @@ Your progress and settings are stored on your device and are deleted if you unin
 To measure how the game is used and how our advertising campaigns perform, the game uses third-party analytics and attribution services. These services may collect: your device's advertising ID, device and app identifiers, approximate location derived from your IP address, device model and operating system, installation and campaign attribution data, crash and performance data, and in-game usage events (for example levels started or completed, play time, upgrades). We do not collect your name, e-mail address or precise location.
 
 ## Third parties
-The game uses **Adjust** (attribution), **GameAnalytics** (gameplay analytics) and the **Meta (Facebook) SDK** (campaign attribution). The game also sends gameplay and performance events, with a random installation identifier, to **Voodoo Analytics**. The rewarded videos shown in this version are simulated screens: no advertising SDK shows ads. Opponents and rankings are simulated on your device. Each acts under its own privacy policy. The game may be distributed in partnership with Voodoo, which may receive the same analytics data. If advertising is added in a future version, this policy will be updated before release.
+The game uses **Adjust** (attribution), **GameAnalytics** (gameplay analytics) and the **Meta (Facebook) SDK** (campaign attribution). The game also sends gameplay and performance events, with a random installation identifier, to **Voodoo Analytics**. This version shows no advertisements. Opponents and rankings are simulated on your device. Each acts under its own privacy policy. The game may be distributed in partnership with Voodoo, which may receive the same analytics data. If advertising is added in a future version, this policy will be updated before release.
 
 ## Notifications
 The game may ask to send reminder notifications. They are scheduled on your device and can be refused or disabled in Android settings.
@@ -31,7 +31,7 @@ softcaze.apps@gmail.com
 
 # Dig & Boom – Politique de confidentialité
 
-Dernière mise à jour : 23 décembre 2026.
+Dernière mise à jour : 30 décembre 2026.
 
 Dig & Boom (« le jeu ») est édité par Softcaze (« nous »). Cette politique explique comment le jeu traite les informations.
 
@@ -41,7 +41,7 @@ Votre progression et vos réglages sont enregistrés sur votre appareil et suppr
 Pour mesurer l'utilisation du jeu et la performance de nos campagnes publicitaires, le jeu utilise des services tiers d'analyse et d'attribution. Ces services peuvent collecter : l'identifiant publicitaire de votre appareil, des identifiants d'appareil et d'application, une localisation approximative déduite de l'adresse IP, le modèle d'appareil et le système d'exploitation, des données d'installation et d'attribution de campagne, des données de plantage et de performance, ainsi que des événements d'usage (niveaux commencés ou terminés, temps de jeu, améliorations). Nous ne collectons ni votre nom, ni votre e-mail, ni votre position précise.
 
 ## Tiers
-Le jeu utilise **Adjust** (attribution), **GameAnalytics** (analyse du jeu) et le **SDK Meta (Facebook)** (attribution des campagnes). Le jeu envoie aussi des événements de jeu et de performance, avec un identifiant d'installation aléatoire, à **Voodoo Analytics**. Les vidéos récompensées de cette version sont des écrans simulés : aucun SDK publicitaire n'affiche d'annonces. Les adversaires et le classement sont simulés sur votre appareil. Chacun agit selon sa propre politique de confidentialité. Le jeu peut être distribué en partenariat avec Voodoo, qui peut recevoir les mêmes données d'analyse. Si de la publicité est ajoutée, cette politique sera mise à jour avant la sortie.
+Le jeu utilise **Adjust** (attribution), **GameAnalytics** (analyse du jeu) et le **SDK Meta (Facebook)** (attribution des campagnes). Le jeu envoie aussi des événements de jeu et de performance, avec un identifiant d'installation aléatoire, à **Voodoo Analytics**. Cette version n'affiche aucune publicité. Les adversaires et le classement sont simulés sur votre appareil. Chacun agit selon sa propre politique de confidentialité. Le jeu peut être distribué en partenariat avec Voodoo, qui peut recevoir les mêmes données d'analyse. Si de la publicité est ajoutée, cette politique sera mise à jour avant la sortie.
 
 ## Notifications
 Le jeu peut demander à envoyer des notifications de rappel. Elles sont programmées sur votre appareil et peuvent être refusées ou désactivées dans les réglages Android.
